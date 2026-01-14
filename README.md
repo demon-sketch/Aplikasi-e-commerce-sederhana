@@ -1,3 +1,3 @@
-# flutter_application_1
+# e-commerce application
 
 A new Flutter project.
